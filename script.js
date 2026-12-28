@@ -17,7 +17,7 @@ if (menuToggle && mainNav) {
 }
 
 // Dica: para alterar o WhatsApp facilmente em um só lugar, troque o número abaixo (DDI + DDD + número)
-const WHATSAPP_NUMBER = '5555937447720';
+const WHATSAPP_NUMBER = '555537447720';
 const whatsappLink = document.getElementById('whatsappLink');
 
 if (whatsappLink && WHATSAPP_NUMBER) {
